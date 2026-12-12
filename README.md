@@ -28,6 +28,7 @@ Many students are ambitious but face too many choices and little clarity about w
 ## App Experience 
 
 > 🎬 **Watch the NIVO App Experience:**
+
 https://github.com/user-attachments/assets/e79c9d3f-6ec3-4311-9ba3-e76dc2a62797
 
 
