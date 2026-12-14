@@ -4,5 +4,6 @@
 
 ## NVIO – Final Presentation
 
-> 📊 **View the Presentation:** [Open Presentation](assets/NIVO.pdf)
+> 📊 **View the Presentation:** [Open Presentation](https://canva.link/ggiz95lntufctmy)
+> 
 
