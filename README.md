@@ -93,9 +93,9 @@ NVIO/
 ```
 ### Quick Links
 
-- **Android App (APK):** [Download NIVO APK ](https://drive.google.com/file/d/1DeldNoY5J42w1qiN5cppjHnH_TnyHkVM/view?usp=sharing)
+- **Android App (APK):** [`Download NIVO APK`](https://drive.google.com/file/d/1DeldNoY5J42w1qiN5cppjHnH_TnyHkVM/view?usp=sharing)
 - **Documentation Index:** [`docs/README.md`](./docs/README.md)
-- **Final Academic Proposal:** [`NVIO-Final_Proposal.pdf`](./docs/proposal/NVIO-Final_Proposal.pdf)
+- **Final Academic Proposal:** [`NVIO-Final_Proposal.pdf`](./docs/proposal/NIVO-Final_Proposal.pdf)
 - **ML Productivity API:** [`ai/focus-productivity-api/README.md`](./ai/focus-productivity-api/README.md) (`POST /predict`, `GET /health`)
 
 - **Interactive Prototype:** [`prototype/index.html`](./prototype/NVIO_updated.html) *(static demo using mock data)*
