@@ -4,4 +4,4 @@
 
 ## NVIO – Final Presentation
 
-> 📊 **View the Presentation:** [Open Presentation](YOUR_PRESENTATION_LINK_HERE)
+> 📊 **View the Presentation:** [Open Presentation](./assets/NIVO.pdf)
